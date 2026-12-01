@@ -150,13 +150,13 @@ else if (strcmp(instrum_name, "laphroiag") == 0) {
    sprintf(interrupt_file_path,"f:\\chemist\\interrupt.csv");//location of interrupt file, if it exist, contains a list of commands
    sprintf(changer_ip,"NULL");
    sprintf(ts_arg,"ordmax=5");
-   sprintf(test_parset,"PROTON"); //has got a broken probe and can only do 1H and 19F
+   sprintf(test_parset,"C13CPD"); //has got a broken probe and can only do 1H and 19F
    test_pos = 60;
    protocol_pos_a = 59;
    protocol_pos_b = 60;
    sprintf(protocol_str_a,"POS59");
    sprintf(protocol_str_b,"POS60");
-   global_atma_flag=0; //if zero, never do atma  
+   global_atma_flag=1; //if zero, never do atma  
 }
 
 else if (strcmp(instrum_name, "tobermory") == 0) {
@@ -178,7 +178,7 @@ else if (strcmp(instrum_name, "lagavulin") == 0) {
    sprintf(interrupt_file_path,"f:\\chemist\\interrupt.csv");//location of interrupt file, if it exist, contains a list of commands
    sprintf(changer_ip,"NULL");
    sprintf(ts_arg,"ordmax=5");
-   sprintf(test_parset,"C13CPD");
+   sprintf(test_parset,"PROTON");
    test_pos = 60;
    protocol_pos_a = 59;
    protocol_pos_b = 60;

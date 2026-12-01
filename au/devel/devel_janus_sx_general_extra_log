@@ -184,7 +184,7 @@ else if (strcmp(instrum_name, "lagavulin") == 0) {
    protocol_pos_b = 60;
    sprintf(protocol_str_a,"POS59");
    sprintf(protocol_str_b,"POS60");
-   global_atma_flag=1; //if zero, never do atma 
+   global_atma_flag=0; //if zero, never do atma 
 }
 else if (strcmp(instrum_name, "glenfairn") == 0) {
     /*glenfairn dependent global variables!!!!!!*/

@@ -1,11 +1,12 @@
 
 char message[1023]="test message";
-char email_to[1024]="djh35@cam.ac.uk";
-
+char email_to[1023]="djh35@cam.ac.uk";
+char tmp_str[2047];
 GETCURDATA
    sprintf(message,"%s",i_argv[2]);
    sprintf(email_to,"%s",i_argv[3]);
-
-   XAU("devel_whoopwhoop_email",message, email_to)
+   sprintf(tmp_str,"sendgui devel_whoopwhoop_email %s %s",message,email_to);
+   //XAU("devel_whoopwhoop_email",message, email_to)
+   XCMD(tmp_str);
 
 QUIT

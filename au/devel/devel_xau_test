@@ -1,0 +1,11 @@
+
+char message[1023]="test message";
+char email_to[1024]="djh35@cam.ac.uk";
+
+GETCURDATA
+   sprintf(message,"%s",i_argv[2]);
+   sprintf(email_to,"%s",i_argv[3]);
+
+   XAU("devel_whoopwhoop_email",tmp_str email_to)
+
+QUIT

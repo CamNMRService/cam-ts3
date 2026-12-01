@@ -121,7 +121,7 @@ if ( strstr(message,"SX") ) //we've been called due to a SX error
   }
   fclose(sxpress_status_file);
   //Lets make a nicer error message
-   snprintf(buffer, sizeof(buffer), "%s%s", sx_error_message, body);
+   snprintf(buffer, sizeof(buffer), "%s  ...  %s", sx_error_message, body);
 } else
       {
          snprintf(buffer, sizeof(buffer), "Error message is : %s",body);

@@ -1,0 +1,24 @@
+##TITLE= Parameter file, TopSpin 3.8.0
+##JCAMPDX= 5.0
+##DATATYPE= Parameter Values
+##NPOINTS= 1	$$ modification sequence number
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= chemist
+$$ 2026-10-23 19:44:28.064 +0100  chemist@laphroiag
+$$ C:\Bruker\cam-ts3\par\reference/j-NOESY.ref/acqu2
+$$ process C:\Bruker\TopSpin3.8.0\prog\mod\edparproc.exe
+##$ACQT0= 0
+##$BF1= 400.13
+##$FnILOOP= 0
+##$FnMODE= 5
+##$NUC1= <1H>
+##$NusJSP= 0
+##$NusT2= 1
+##$NusTD= 0
+##$O1= 2600.845
+##$ProjAngle= 0
+##$SFO1= 400.132600845
+##$SW= 15.999976000156
+##$SW_h= 6402.1120104
+##$TD= 512
+##END=

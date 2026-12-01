@@ -874,8 +874,9 @@ while ( finish != TRUE ) //THE MAIN LOOP
 		 XAU("parse_sexpress_web","")
 	  }
     sprintf(tmp_str, "SX_INSERT_ERROR_%i_%s", cpos, tmp_fname);
-    XAU("devel_whoopwhoop_email",tmp_str)
-	XAU("devel_whoopwhoop_email",tmp_str,comments)
+    //XAU("devel_whoopwhoop_email",tmp_str)
+	sprintf(tmp_cmd,"sendgui devel_whoopwhoop_email %s nmr@ch.cam.ac.uk",tmp_str);
+	sprintf(tmp_cmd,"sendgui devel_whoopwhoop_email %s %s",tmp_str, comments);
 	}
 	if (strcmp(changer_ip, "NULL") != 0) {
 	 XAU("parse_sexpress_web","") //lets parse any samplexpress log as we have the sample in now.

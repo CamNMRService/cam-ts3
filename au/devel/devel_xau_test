@@ -6,6 +6,6 @@ GETCURDATA
    sprintf(message,"%s",i_argv[2]);
    sprintf(email_to,"%s",i_argv[3]);
 
-   XAU("devel_whoopwhoop_email",tmp_str email_to)
+   XAU("devel_whoopwhoop_email",message email_to)
 
 QUIT
